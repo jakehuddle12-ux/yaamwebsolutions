@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Yaam Web Solutions — Best Website Designing Company in Jammu & Kashmir</title>
+  <meta name="description" content="Yaam Web Solutions — Leading web design & development company in Jammu & Kashmir. Mobile-responsive, SEO-optimized websites, apps, ERP, e-commerce and digital marketing." />
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <style>
+    /* small UI niceties */
+    .gradient { background: linear-gradient(90deg,#0f172a,#0ea5a4); }
+    .glass { background: rgba(255,255,255,0.06); backdrop-filter: blur(6px); }
+    .container-max{ max-width:1200px; }
+  </style>
+</head>
+<body class="bg-gray-900 text-gray-100 antialiased">
+  <!-- NAV -->
+  <header class="sticky top-0 z-50 bg-opacity-60 glass border-b border-gray-800">
+    <div class="container-max mx-auto flex items-center justify-between p-4">
+      <a href="#" class="flex items-center gap-3">
+        <div class="h-10 w-10 rounded-lg gradient flex items-center justify-center text-white font-bold">Y</div>
+        <div>
+          <h1 class="text-lg font-semibold">Yaam Web Solutions</h1>
+          <p class="text-xs text-gray-400">Web Design Company — Jammu & Kashmir</p>
+        </div>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm text-gray-300">
+        <a href="#services" class="hover:text-white">Services</a>
+        <a href="#work" class="hover:text-white">Our Work</a>
+        <a href="#process" class="hover:text-white">Process</a>
+        <a href="#faq" class="hover:text-white">FAQ</a>
+        <a href="#contact" class="px-4 py-2 bg-teal-500 text-gray-900 rounded-md font-semibold hover:opacity-95">Start Your Project</a>
+      </nav>
+      <button id="navToggle" class="md:hidden p-2 rounded hover:bg-gray-800">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <div id="mobileNav" class="hidden md:hidden border-t border-gray-800">
+      <div class="p-4 flex flex-col gap-2">
+        <a href="#services" class="py-2">Services</a>
+        <a href="#work" class="py-2">Our Work</a>
+        <a href="#process" class="py-2">Process</a>
+        <a href="#faq" class="py-2">FAQ</a>
+        <a href="#contact" class="py-2 bg-teal-500 text-gray-900 text-center rounded">Start Your Project</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="container-max mx-auto px-6 py-16 grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+    <div>
+      <p class="text-sm text-teal-300 font-medium">Leading Web Design Company in Kashmir</p>
+      <h2 class="mt-4 text-4xl font-extrabold leading-tight">Beautiful, Fast & SEO-Optimized Websites for Businesses in Jammu & Kashmir</h2>
+      <p class="mt-4 text-gray-300">With over <strong>10 years of experience</strong>, we build responsive <a href="https://yaamwebsolutions.com/">Website Development</a>, mobile apps, ERP systems and e-commerce stores that rank on Google and convert visitors into customers.</p>
+
+      <div class="mt-6 flex gap-3">
+        <a href="#contact" class="px-5 py-3 bg-teal-500 text-gray-900 rounded-md font-semibold">Start Your Project</a>
+        <a href="https://yaamwebsolutions.com" class="px-5 py-3 border border-gray-700 rounded-md text-sm">Learn More</a>
+      </div>
+
+      <ul class="mt-6 grid grid-cols-2 gap-3 text-sm text-gray-300">
+        <li>✔ Mobile Responsive</li>
+        <li>✔ SEO Optimized</li>
+        <li>✔ Fast Loading</li>
+        <li>✔ Secure & Scalable</li>
+      </ul>
+    </div>
+
+    <div class="flex items-center justify-center">
+      <div class="w-full max-w-md p-6 bg-gradient-to-br from-slate-800 to-slate-700 rounded-xl shadow-lg glass">
+        <h3 class="text-xl font-semibold mb-3">Get a Free Proposal</h3>
+        <form class="space-y-3">
+          <div>
+            <label class="text-xs text-gray-400">Name</label>
+            <input class="mt-1 w-full px-3 py-2 rounded bg-gray-900 border border-gray-800" placeholder="Your name" />
+          </div>
+          <div>
+            <label class="text-xs text-gray-400">Email</label>
+            <input type="email" class="mt-1 w-full px-3 py-2 rounded bg-gray-900 border border-gray-800" placeholder="you@example.com" />
+          </div>
+          <div>
+            <label class="text-xs text-gray-400">Project Brief</label>
+            <textarea class="mt-1 w-full px-3 py-2 rounded bg-gray-900 border border-gray-800" rows="3" placeholder="Short description"></textarea>
+          </div>
+          <div class="flex items-center justify-between">
+            <button class="px-4 py-2 bg-teal-500 text-gray-900 rounded font-semibold">Send Proposal</button>
+            <a href="#contact" class="text-sm text-gray-400">Or book a call</a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="bg-gray-850 py-12">
+    <div class="container-max mx-auto px-6">
+      <h3 class="text-2xl font-bold">Our Services</h3>
+      <p class="mt-2 text-gray-400">Comprehensive digital solutions tailored to businesses across Jammu & Kashmir.</p>
+
+      <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Card -->
+        <article class="p-6 rounded-xl glass border border-gray-800">
+          <h4 class="text-lg font-semibold">Web Design & Development</h4>
+          <p class="mt-2 text-sm text-gray-300">Responsive designs, custom development and SEO-optimized websites that perform.</p>
+          <ul class="mt-3 text-sm text-gray-400">
+            <li>• Responsive Design</li>
+            <li>• Custom Development</li>
+            <li>• SEO Optimization</li>
+          </ul>
+          <a href="#" class="mt-4 inline-block text-teal-300 font-medium">Learn more →</a>
+        </article>
+
+        <article class="p-6 rounded-xl glass border border-gray-800">
+          <h4 class="text-lg font-semibold">Mobile App Development</h4>
+          <p class="mt-2 text-sm text-gray-300">iOS & Android apps, cross-platform solutions and scalable architectures.</p>
+          <a href="#" class="mt-4 inline-block text-teal-300 font-medium">Learn more →</a>
+        </article>
+
+        <article class="p-6 rounded-xl glass border border-gray-800">
+          <h4 class="text-lg font-semibold">E-Commerce & ERP</h4>
+          <p class="mt-2 text-sm text-gray-300">Custom online stores, payment integration, ERP modules and process automation.</p>
+          <a href="#" class="mt-4 inline-block text-teal-300 font-medium">Learn more →</a>
+        </article>
+
+        <article class="p-6 rounded-xl glass border border-gray-800">
+          <h4 class="text-lg font-semibold">Search Engine Optimization (SEO)</h4>
+          <p class="mt-2 text-sm text-gray-300">Keyword research, technical SEO, on-page optimization and performance tracking.</p>
+          <a href="#" class="mt-4 inline-block text-teal-300 font-medium">Learn more →</a>
+        </article>
+
+        <article class="p-6 rounded-xl glass border border-gray-800">
+          <h4 class="text-lg font-semibold">Social Media Marketing</h4>
+          <p class="mt-2 text-sm text-gray-300">Content strategy, campaigns and analytics to grow your audience.</p>
+          <a href="#" class="mt-4 inline-block text-teal-300 font-medium">Learn more →</a>
+        </article>
+
+        <article class="p-6 rounded-xl glass border border-gray-800">
+          <h4 class="text-lg font-semibold">Custom Software & Cloud</h4>
+          <p class="mt-2 text-sm text-gray-300">Tailored business software, cloud infrastructure and robust data security.</p>
+          <a href="#" class="mt-4 inline-block text-teal-300 font-medium">Learn more →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process" class="py-12">
+    <div class="container-max mx-auto px-6">
+      <h3 class="text-2xl font-bold">Our Proven Web Development Process</h3>
+      <p class="mt-2 text-gray-400">A transparent, step-by-step approach to deliver projects on time and on budget.</p>
+
+      <div class="mt-6 grid grid-cols-1 md:grid-cols-4 gap-4">
+        <div class="p-4 bg-gray-800 rounded-lg text-center">
+          <div class="text-teal-300 font-bold">1</div>
+          <h4 class="font-semibold mt-2">Discovery & Planning</h4>
+          <p class="text-sm text-gray-400 mt-1">Goals, audience & scope</p>
+        </div>
+        <div class="p-4 bg-gray-800 rounded-lg text-center">
+          <div class="text-teal-300 font-bold">2</div>
+          <h4 class="font-semibold mt-2">Design & Prototyping</h4>
+          <p class="text-sm text-gray-400 mt-1">UI/UX mockups & feedback</p>
+        </div>
+        <div class="p-4 bg-gray-800 rounded-lg text-center">
+          <div class="text-teal-300 font-bold">3</div>
+          <h4 class="font-semibold mt-2">Development & Integration</h4>
+          <p class="text-sm text-gray-400 mt-1">Build, APIs & CMS</p>
+        </div>
+        <div class="p-4 bg-gray-800 rounded-lg text-center">
+          <div class="text-teal-300 font-bold">4</div>
+          <h4 class="font-semibold mt-2">Testing & Launch</h4>
+          <p class="text-sm text-gray-400 mt-1">QA, performance & deployment</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK / PORTFOLIO -->
+  <section id="work" class="py-12 bg-gray-850">
+    <div class="container-max mx-auto px-6">
+      <h3 class="text-2xl font-bold">Featured Work</h3>
+      <p class="mt-2 text-gray-400">A selection of recent projects showcasing design, development and conversions.</p>
+
+      <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="rounded-lg overflow-hidden bg-gray-900 border border-gray-800">
+          <div class="p-4">
+            <h4 class="font-semibold">Corporate Website — Retail Client</h4>
+            <p class="text-sm text-gray-400 mt-2">Responsive site with integrated catalog and lead capture.</p>
+          </div>
+        </div>
+        <div class="rounded-lg overflow-hidden bg-gray-900 border border-gray-800">
+          <div class="p-4">
+            <h4 class="font-semibold">E-commerce Store</h4>
+            <p class="text-sm text-gray-400 mt-2">Custom shopping experience with optimized checkout flow.</p>
+          </div>
+        </div>
+        <div class="rounded-lg overflow-hidden bg-gray-900 border border-gray-800">
+          <div class="p-4">
+            <h4 class="font-semibold">Mobile App UI/UX</h4>
+            <p class="text-sm text-gray-400 mt-2">Intuitive app designed for user retention and engagement.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="py-12">
+    <div class="container-max mx-auto px-6">
+      <h3 class="text-2xl font-bold">Frequently Asked Questions</h3>
+      <div class="mt-4 space-y-3">
+        <details class="p-4 bg-gray-800 rounded-lg">
+          <summary class="font-medium">What services do you offer?</summary>
+          <p class="mt-2 text-gray-400">We offer website design, web & mobile development, SEO, social media marketing, ERP solutions and e-commerce development.</p>
+        </details>
+        <details class="p-4 bg-gray-800 rounded-lg">
+          <summary class="font-medium">How long does it take to build a website?</summary>
+          <p class="mt-2 text-gray-400">Most websites take <strong>2–6 weeks</strong>, depending on complexity and scope.</p>
+        </details>
+        <details class="p-4 bg-gray-800 rounded-lg">
+          <summary class="font-medium">Are your websites mobile-friendly and secure?</summary>
+          <p class="mt-2 text-gray-400">Yes — all sites are responsive and secured using SSL and modern security practices.</p>
+        </details>
+        <details class="p-4 bg-gray-800 rounded-lg">
+          <summary class="font-medium">How much does a website cost?</summary>
+          <p class="mt-2 text-gray-400">Costs vary by features and design. Contact us for a tailored quote and package options.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / CTA -->
+  <section id="contact" class="py-12 bg-gradient-to-r from-slate-900 to-slate-800">
+    <div class="container-max mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h3 class="text-2xl font-bold">Ready to Transform Your Digital Presence?</h3>
+        <p class="mt-2 text-gray-300">Let's collaborate to create something extraordinary that drives your business forward.</p>
+
+        <div class="mt-6 text-sm text-gray-300 space-y-2">
+          <p>📍 Jammu & Kashmir, India</p>
+          <p>📞 Call / WhatsApp: +91-XXXXXXXXXX</p>
+          <p>✉️ Email: info@yaamwebsolutions.com</p>
+        </div>
+      </div>
+
+      <form class="p-6 bg-gray-900 rounded-lg glass">
+        <div class="grid grid-cols-1 gap-3">
+          <input placeholder="Full name" class="px-3 py-2 rounded bg-gray-800 border border-gray-700" />
+          <input placeholder="Email address" class="px-3 py-2 rounded bg-gray-800 border border-gray-700" />
+          <input placeholder="Phone (optional)" class="px-3 py-2 rounded bg-gray-800 border border-gray-700" />
+          <textarea placeholder="Tell us about your project" rows="4" class="px-3 py-2 rounded bg-gray-800 border border-gray-700"></textarea>
+          <div class="flex items-center justify-between">
+            <button class="px-4 py-2 bg-teal-500 text-gray-900 rounded font-semibold">Send Message</button>
+            <a class="text-sm text-gray-400" href="#">Privacy & Security</a>
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-6 border-t border-gray-800">
+    <div class="container-max mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4">
+      <p class="text-sm text-gray-400">© <span id="year"></span> Yaam Web Solutions. All rights reserved.</p>
+      <div class="text-sm text-gray-400">Designed & Developed with ❤️ in Jammu & Kashmir</div>
+    </div>
+  </footer>
+
+  <script>
+    // small interactivity
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const navToggle = document.getElementById('navToggle');
+    const mobileNav = document.getElementById('mobileNav');
+    navToggle && navToggle.addEventListener('click', () => mobileNav.classList.toggle('hidden'));
+  </script>
+</body>
+</html>
